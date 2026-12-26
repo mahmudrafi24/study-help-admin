@@ -1,10 +1,23 @@
 # StudyHelp · Admin website
 
-[Run all three projects locally](https://github.com/mahmudrafi24/study-help-backend#local-setup) or serve this directory with `python3 -m http.server 5174 --bind 127.0.0.1`. Open http://localhost:5174 with the API running. Create the first administrator through the API project's command line.
+This Next.js App Router frontend uses React client components and keeps the existing hash links.
+
+## Local development
+
+Use Node.js 22 or newer and npm. Follow the [backend setup](https://github.com/mahmudrafi24/study-help-backend#local-setup) to run the API and create the first administrator.
+
+```sh
+npm ci
+npm run dev
+```
+
+Open http://localhost:5174. The API defaults to http://localhost:8000. To override it, set `NEXT_PUBLIC_API_URL` in `.env.local` and restart the development server.
 
 Use Exam bank to draft, publish, edit or remove timed exams. Add four distinct options and a worked explanation per question. Saving with Published to students checked makes an exam available on the [student site](https://github.com/mahmudrafi24/study-help). Attempts displays scores. Students controls access and suspension.
 
-Deploy as a static site without a build step. Set apiURL in config.js to the HTTPS API origin without a trailing slash. Set ADMIN_ORIGIN on the API to this site's exact origin and adminURL in the student website to this site's URL. Never store credentials in the frontend.
+## Deployment
+
+Set `NEXT_PUBLIC_API_URL` to the HTTPS API origin without a trailing slash before running `npm run build`. Publish the contents of `out/` at the site root. Rebuild whenever the API origin changes. Set `ADMIN_ORIGIN` on the API to this site's exact origin and `adminURL` in the student website to this site's URL. Never store credentials in the frontend.
 
 ## Design
 

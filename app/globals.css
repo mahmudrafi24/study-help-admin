@@ -1,24 +1,24 @@
 @font-face {
   font-family: Abril;
-  src: url(assets/abril.ttf);
+  src: url(/assets/abril.ttf);
 }
 @font-face {
   font-family: Poppins;
-  src: url(assets/poppins.woff);
+  src: url(/assets/poppins.woff);
 }
 @font-face {
   font-family: Poppins;
-  src: url(assets/medium.woff);
+  src: url(/assets/medium.woff);
   font-weight: 500;
 }
 @font-face {
   font-family: Poppins;
-  src: url(assets/semibold.woff);
+  src: url(/assets/semibold.woff);
   font-weight: 600 900;
 }
 @font-face {
   font-family: Roboto;
-  src: url(assets/roboto.woff);
+  src: url(/assets/roboto.woff);
 }
 :root {
   --ink: #0e2c75;
@@ -146,7 +146,7 @@ small {
 }
 .art {
   border-radius: 24px;
-  background: url(assets/login.jpg) center/cover;
+  background: url(/assets/login.jpg) center/cover;
 }
 .auth h1 {
   font-size: 32px;
@@ -610,7 +610,7 @@ dialog::backdrop {
   .auth .brand {
     width: 100%;
     min-height: 230px;
-    background: url(assets/login.jpg) center/cover;
+    background: url(/assets/login.jpg) center/cover;
     align-content: center;
     border-radius: 12px;
     margin: 0;
